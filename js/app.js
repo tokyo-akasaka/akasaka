@@ -110,6 +110,7 @@ function cardFor(dish,index){
  }
  tools.append(listen);
  const shareActions=card.querySelector('.dish-actions')||body.querySelector('.dish-actions');if(shareActions)tools.append(shareActions);
+ if(dish.spicy){const badge=node('span','spicy-indicator');badge.title=t().spicy;const image=node('img');image.src='assets/icons/spicy.webp';image.alt=t().spicy;image.width=30;image.height=30;badge.append(image);tools.append(badge);}
  const media=card.querySelector('.dish-media');
  if(media){
   const visual=node('div','dish-visual');visual.append(media,tools);

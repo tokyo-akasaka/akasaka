@@ -1267,7 +1267,8 @@
     "twoPersons": true,
     "sourcePage": 9,
     "imagePosition": "50% 50%",
-    "imageFilter": "none"
+    "imageFilter": "none",
+    "spicy": true
   },
   {
     "reference": "SH37",
@@ -1321,13 +1322,14 @@
     "allergens": [
       "fish"
     ],
-    "buffetStars": 0,
+    "buffetStars": 2,
     "twoPersons": false,
     "sourcePage": 9,
     "reviewPending": false,
     "imagePosition": "50% 50%",
     "imageFilter": "none",
-    "imageZoom": 1.22
+    "imageZoom": 1.22,
+    "spicy": true
   },
   {
     "reference": "SH39",
@@ -2048,7 +2050,8 @@
     "sourcePage": 11,
     "imagePosition": "50% 50%",
     "imageFilter": "none",
-    "imageZoom": 1.08
+    "imageZoom": 1.08,
+    "spicy": true
   },
   {
     "reference": "TK51",
@@ -2671,7 +2674,8 @@
     "twoPersons": false,
     "sourcePage": 15,
     "imagePosition": "50% 50%",
-    "imageFilter": "none"
+    "imageFilter": "none",
+    "spicy": true
   },
   {
     "reference": "RS78",
@@ -2700,7 +2704,8 @@
     "buffetStars": 0,
     "twoPersons": false,
     "sourcePage": 15,
-    "reviewPending": false
+    "reviewPending": false,
+    "spicy": true
   },
   {
     "reference": "CR90",
@@ -3098,7 +3103,8 @@
     ],
     "buffetStars": 0,
     "twoPersons": false,
-    "sourcePage": 18
+    "sourcePage": 18,
+    "spicy": true
   },
   {
     "reference": "CR117",
@@ -3408,7 +3414,8 @@
     "buffetStars": 0,
     "twoPersons": false,
     "sourcePage": 21,
-    "reviewPending": false
+    "reviewPending": false,
+    "spicy": true
   },
   {
     "reference": "CR139",
@@ -3436,7 +3443,8 @@
     ],
     "buffetStars": 0,
     "twoPersons": false,
-    "sourcePage": 21
+    "sourcePage": 21,
+    "spicy": true
   },
   {
     "reference": "MR137",

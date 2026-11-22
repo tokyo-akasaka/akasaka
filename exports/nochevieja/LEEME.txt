@@ -1,0 +1,7 @@
+NOCHEVIEJA — VERSIÓN FESTIVA
+
+Tres HTML independientes: index_akasaka.html, index_ocha-yaki.html e index_toky.html.
+Sin año, sin fotos de comida. Logotipo destacado, precio protagonista, buffet libre y bebida ilimitada.
+Cada archivo contiene sus estilos, logotipo y fondo optimizado. No necesita librerías ni fuentes externas.
+Se conservan el precio y las condiciones del PDF facilitado. Akasaka y Tokyo incluyen cava y café; Ocha-Yaki no los menciona. Solo Akasaka y Ocha-Yaki contienen el símbolo de platos excluidos.
+Los HTML se pueden subir juntos a un alojamiento estático o abrir directamente. No se ha sustituido la portada de la carta.

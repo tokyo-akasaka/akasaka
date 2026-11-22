@@ -8,7 +8,7 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         path = unquote(urlsplit(self.path).path)
         parts = Path(path.lstrip('/')).parts
-        if '..' in parts or not (path in ('/', '/index.html', '/menu.html') or (parts and parts[0] in {'css', 'js', 'data', 'assets'})):
+        if '..' in parts or not (path in ('/', '/index.html', '/menu.html', '/index_akasaka.html', '/index_ocha-yaki.html', '/index_toky.html') or (parts and parts[0] in {'css', 'js', 'data', 'assets'})):
             self.send_error(404); return
         target = (ROOT / path.lstrip('/')).resolve()
         if path == '/': target = ROOT / 'index.html'
