@@ -366,12 +366,14 @@
       "es": "4 uds.",
       "en": "4 pcs."
     },
-    "allergens": [
+     "allergens": [
       "soy",
-      "fish",
-      "sesame",
+      "milk",
       "gluten",
-      "egg"
+       "egg",
+       "mustard",
+       "lupins",  
+      "sulphites"
     ],
     "buffetStars": 2,
     "twoPersons": true,
